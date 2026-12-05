@@ -1,0 +1,8 @@
+{
+  "name": "BODYCAM // CQB Tactical Protocol",
+  "description": "Prototipo FPS táctico ultrarrealista estilo Bodycam y Modern Warfare en Three.js con Gunsmith, personalización de operador 3D, IA táctica y multijugador WebSocket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
